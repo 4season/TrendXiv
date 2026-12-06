@@ -1,7 +1,8 @@
-# 📈 TrendXiv: 이 논문, 주목받을까?
+# 📈 TrendXiv
+
+**arXiv 논문 트렌드 예측** (arXiv Paper Trend Prediction)
 
 > 새로 올라온 arXiv 논문이 **앞으로 일주일 동안 얼마나 주목받을지(낮음·중간·높음)를 예측해 본** 머신러닝 프로젝트입니다.
-> *arXiv Paper Trend Prediction using PCA and Machine Learning Classifiers*
 
 ## 1. 소개
 
